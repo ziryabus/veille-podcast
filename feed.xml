@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Le cloud de l&#x27;US Air Force piraté</title>
+      <description>Cloud One de l&#x27;US Air Force piraté ; Azure AI Gateway disponible ; fonds tech souverain européen de 50 milliards</description>
+      <pubDate>Mon, 30 Nov 2026 07:00:00 +0000</pubDate>
+      <guid isPermaLink="false">veille-2026-11-30.mp3</guid>
+      <enclosure url="https://ziryabus.github.io/veille-podcast/episodes/2026-11-30.mp3" length="1356480" type="audio/mpeg"/>
+      <itunes:duration>226</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Récap de la semaine du 23 au 27 novembre</title>
       <description>CrowdStrike rachète Zscaler ; SAP et 1Password piratés via GitHub ; Microsoft en Code Red</description>
       <pubDate>Sat, 28 Nov 2026 07:00:00 +0000</pubDate>
