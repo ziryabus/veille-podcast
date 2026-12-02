@@ -1,0 +1,21 @@
+Bonjour Ziryab, nous sommes le mercredi 2 décembre, voici votre veille.
+
+On commence par la grande conférence d'Amazon Web Services à Las Vegas. Hier, son patron Matt Garman a fait sa keynote, et deux annonces vous intéressent directement.
+
+La première s'appelle Greenlight. C'est un outil pour encadrer les agents d'intelligence artificielle. L'entreprise écrit ses règles en langage courant, par exemple : ne jamais déplacer d'argent sans validation humaine. AWS les traduit en règles strictes et les applique dans un moteur placé en dehors de l'agent. L'agent ne peut ni les voir, ni les modifier, et toute action interdite est bloquée. Delta Air Lines prévoit de l'utiliser, et Salesforce et ServiceNow le branchent sur leurs propres agents. Pour vous, la question est simple : qui, chez vos clients, va écrire ces règles ? Le RSSI, le juriste, le métier ? C'est un nouveau rôle de gouvernance de l'IA qui se dessine.
+
+La deuxième annonce, c'est Bedrock Gateway. Une passerelle qui fixe un budget d'IA en dollars par salarié, par équipe ou par rôle. Quand le plafond est atteint, les requêtes s'arrêtent. Et un routage automatique envoie chaque demande vers le modèle le moins cher capable de la traiter. AWS parle de 40 à 50 % d'économies, et monday.com de 57 % sur ses propres tests. Vous vous souvenez, Microsoft avait sorti la même chose la semaine dernière avec Azure AI Gateway. Le pilotage des coûts de l'IA devient une brique standard. Les DSI vont avoir besoin de profils FinOps capables de tenir ces budgets.
+
+Côté data, AWS fait un pari remarqué : son service d'analyse Athena est reconstruit autour de DuckDB, un moteur open source très apprécié des data engineers, dont les créateurs ont rejoint Amazon. AWS annonce des requêtes jusqu'à deux fois plus rapides et jusqu'à 50 % moins chères, sans publier son test. DuckDB arrivera aussi dans Redshift en 2027. Un bon sujet avec un CDO.
+
+Passons à la cyber, en France. Hier après-midi, un pirate a mis en vente sur un forum une base de 488 000 lignes qu'il attribue à COM Network, l'entreprise d'Aix-en-Provence qui fournit les tablettes des lycéens de la région Sud. L'échantillon contient des noms, adresses, dates de naissance et identifiants, mais pas de mots de passe. Attention, rien n'est confirmé : ni l'entreprise ni la Région ne se sont exprimées. Mais le sujet de la sécurité des sous-traitants des collectivités est bien là.
+
+Toujours en cyber, vous avez peut-être vu passer une inquiétude sur le chiffrement post-quantique, après des travaux d'Anthropic. Rassurez-vous : Anthropic précise n'avoir cassé aucun standard, et des experts indépendants ne voient pas de menace immédiate. Un bon exemple de ce qu'on attend d'un RSSI : trier l'alerte réelle du bruit.
+
+En politique et business, Nvidia va obliger ses clients cloud hors des États-Unis à installer un logiciel de surveillance, qui pourrait aider les régulateurs à vérifier où se trouvent les puces. Pour les Européens qui louent du calcul IA, c'est une question de souveraineté. Et la start-up Nuvacore, créée par d'anciens ingénieurs d'Apple, lèverait plus de 200 millions de dollars pour une valorisation de 2,2 milliards, afin de concevoir des processeurs pour l'IA.
+
+Vu d'ailleurs, les États-Unis. Le College Board, qui organise le SAT, a révélé une fuite de données où l'IA aurait été utilisée. Et le FBI lance un programme baptisé Countershift, pour protéger les infrastructures critiques contre les cyberattaques assistées par IA. Après la Suisse et le Canada, Washington s'organise.
+
+Pour finir, votre phrase d'accroche : « AWS vend désormais des règles que vos agents IA ne peuvent pas contourner, et un plafond de dépense IA par salarié. Chez vous, qui écrit ces règles, et qui tient ce budget ? »
+
+Bonne journée Ziryab, et à demain.

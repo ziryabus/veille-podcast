@@ -1,0 +1,57 @@
+<div style="font-family:Arial,Helvetica,sans-serif;max-width:680px;margin:0 auto;color:#1f2937;line-height:1.5;font-size:15px">
+<p style="color:#6b7280;font-size:13px;margin:0">Veille techno · mercredi 2 décembre 2026 · nouvelles du 1er décembre</p>
+<h1 style="font-size:22px;margin:6px 0 16px">Bonjour Ziryab, voici votre veille</h1>
+
+<div style="background:#eef2ff;border-left:4px solid #4f46e5;padding:12px 16px;margin-bottom:20px">
+<b>L'essentiel en 3 lignes</b>
+<ul style="margin:6px 0 0;padding-left:20px">
+<li>Keynote de Matt Garman à re:Invent : AWS lance Greenlight, des règles écrites en français courant que les agents IA ne peuvent ni voir ni contourner, et un « péage » Bedrock qui plafonne les dépenses d'IA par utilisateur.</li>
+<li>AWS reconstruit Athena autour de DuckDB, le moteur open source à la mode, dont les créateurs ont rejoint Amazon : jusqu'à 2 fois plus rapide et 50 % moins cher, selon AWS.</li>
+<li>Un pirate met en vente une base de 488 000 lignes attribuée à COM Network, prestataire des tablettes des lycéens de la région Sud. Fuite non confirmée à ce stade.</li>
+</ul></div>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">IA et gouvernance</h2>
+
+<p><b>AWS Greenlight : des garde-fous que l'agent ne peut pas contourner.</b> Présenté le 1er décembre en préversion, Greenlight permet d'écrire des règles en langage courant (par exemple « ne jamais déplacer d'argent sans validation »). AWS les traduit en règles strictes par raisonnement automatique et les applique dans un moteur placé hors de l'agent, qui bloque toute action interdite. L'outil peut aussi proposer des règles à partir des procédures internes. Delta Air Lines prévoit de l'utiliser, Salesforce et ServiceNow le branchent sur leurs agents. Ni prix ni date de disponibilité générale.<br>
+<i>Pourquoi c'est important pour vous :</i> le contrôle des agents IA sort du discours pour devenir un produit. Qui écrit ces règles ? Le RSSI, le juriste, le métier ? C'est un nouveau rôle hybride (gouvernance de l'IA, risques) à proposer à vos clients.<br>
+<a href="https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/">Tbreak, 1er déc.</a></p>
+
+<p><b>Bedrock Gateway : un budget d'IA par salarié.</b> Toujours lors de la keynote, AWS ouvre en préversion restreinte une passerelle qui fixe une limite en dollars par utilisateur, équipe ou rôle, et choisit les modèles autorisés. Une fois la limite atteinte, les requêtes sont bloquées. Un routage automatique envoie chaque demande vers le modèle le moins cher capable de la traiter : 40 à 50 % d'économie selon les premiers résultats d'AWS, 57 % selon monday.com. Cela fonctionne pour l'instant avec les modèles d'Anthropic et d'OpenAI.<br>
+<i>Pourquoi c'est important pour vous :</i> après Azure AI Gateway la semaine dernière, AWS répond. Le FinOps de l'IA devient une brique standard des grands clouds : les DSI vont chercher des profils capables de piloter ces budgets.<br>
+<a href="https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/">Tbreak, 1er déc.</a></p>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">Data</h2>
+
+<p><b>AWS parie sur DuckDB.</b> Amazon Athena est le premier service d'analyse d'AWS reconstruit autour de DuckDB, un moteur open source très populaire chez les data engineers. AWS annonce des requêtes jusqu'à 2 fois plus rapides et jusqu'à 50 % moins chères au-delà de 100 Go, sans publier le test qui le prouve. DuckDB arrive aussi dans EMR et Redshift en 2027. Ses créateurs font désormais partie d'AWS et gardent le projet en open source.<br>
+<i>Pourquoi c'est important pour vous :</i> les équipes data vont réviser leurs choix d'architecture et leurs coûts d'entrepôt. Les compétences DuckDB deviennent recherchées : un bon signal pour vos clients qui recrutent un CDO ou un responsable data.<br>
+<a href="https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/">Tbreak, 1er déc.</a></p>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">Cyber</h2>
+
+<p><b>Tablettes des lycéens : une fuite revendiquée chez COM Network.</b> Le 1er décembre, un pirate nommé « Alduin » a mis en vente sur un forum criminel une base de 488 000 lignes qu'il attribue à COM Network (Aix-en-Provence), qui fournit les tablettes des lycéens de la région Sud. L'échantillon publié contient noms, dates de naissance, adresses, e-mails, établissements et identifiants, sans mot de passe. Il concerne surtout la région PACA et d'anciens élèves. Ni l'entreprise ni la Région n'ont confirmé.<br>
+<i>Pourquoi c'est important pour vous :</i> les collectivités confient de plus en plus le numérique éducatif à des prestataires. La sécurité des sous-traitants devient un sujet pour les DSI des régions et leurs RSSI.<br>
+<a href="https://www.cyberattaque.org/com-network-cyberattaque-tablette-scolaire/">Cyberattaque.org, 1er déc.</a></p>
+
+<p><b>Chiffrement post-quantique : pas de menace immédiate.</b> Des travaux d'Anthropic remettant en cause certaines hypothèses mathématiques du chiffrement « résistant au quantique » ont semé l'inquiétude ce week-end. Anthropic précise que son IA n'a cassé aucun standard actuel, et une évaluation indépendante d'experts en cryptographie conclut à l'absence de menace immédiate.<br>
+<i>Pourquoi c'est important pour vous :</i> la migration post-quantique est déjà au programme des banques et des opérateurs d'importance vitale. Cet épisode rappelle qu'il faut des RSSI capables de trier l'alerte réelle du bruit.<br>
+<a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption">MIT Technology Review, 30 nov.</a> · <a href="https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/">Scientific American</a></p>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">Politique et business</h2>
+
+<p><b>Nvidia impose un mouchard à ses clients cloud hors des États-Unis.</b> Selon TechCrunch, les clients non américains du cloud IA spécialisé devront installer un logiciel de surveillance qui pourrait aider les régulateurs à vérifier où se trouvent les GPU et à faire respecter les restrictions à l'export. Nvidia crée aussi de nouveaux postes de direction dédiés à la sécurité et à la conformité.<br>
+<i>Pourquoi c'est important pour vous :</i> pour les entreprises européennes qui louent du calcul IA, la souveraineté passe aussi par ce que le fournisseur de puces voit de leurs installations. Et la conformité export crée des postes, même chez les fabricants.<br>
+<a href="https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/">TechCrunch, 30 nov.</a></p>
+
+<p><b>Nuvacore, ex-ingénieurs d'Apple, lève plus de 200 millions de dollars.</b> Selon Axios, la start-up fondée par d'anciens concepteurs de puces d'Apple lève plus de 200 millions de dollars, notamment auprès de Coatue, pour une valorisation de 2,2 milliards. Elle conçoit des processeurs (CPU) de nouvelle génération pour l'IA. Levée en cours, non finalisée.<br>
+<i>Pourquoi c'est important pour vous :</i> la bataille du matériel IA ne se joue plus seulement sur les GPU. Les talents en conception de puces sont rares et très convoités.<br>
+<a href="https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm">Axios, 30 nov.</a></p>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">Vu d'ailleurs</h2>
+<p>États-Unis : le College Board, l'organisme qui fait passer le SAT, a révélé une fuite de données touchant des élèves et des professionnels, dans laquelle l'IA aurait été utilisée. Le même jour, le FBI a lancé « Countershift », un programme interministériel pour protéger les infrastructures critiques contre les cyberattaques assistées par IA (peu de détails publics à ce stade). Après la Suisse et le Canada, Washington structure sa réponse : la question arrivera vite en Europe.<br>
+<a href="https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach">The Verge</a> · <a href="https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks">Axios, 30 nov.</a></p>
+
+<div style="background:#f0fdf4;border-left:4px solid #16a34a;padding:12px 16px;margin-top:20px">
+<b>Phrase d'accroche pour vos rendez-vous</b><br>
+« AWS vend désormais des règles que vos agents IA ne peuvent pas contourner, et un plafond de dépense IA par salarié. Chez vous, qui écrit ces règles et qui tient ce budget ? »
+</div>
+</div>
