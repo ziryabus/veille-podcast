@@ -1,0 +1,21 @@
+Bonjour Ziryab. Nous sommes le vendredi 4 décembre, et voici votre veille du jour. Au programme : un hébergeur européen piraté, Emmanuel Macron qui défend l'emploi des jeunes face à l'IA, et Claude, le modèle d'Anthropic, qui s'installe directement chez les clients d'AWS.
+
+On commence par la cyber, avec IONOS. Ce grand hébergeur allemand, très présent en France, a confirmé le 2 décembre un accès non autorisé à son cloud public. Par précaution, il a restreint plusieurs services. À Paris, Kubernetes managé et le déploiement de ressources cloud sont dégradés, et les serveurs cloud et les VPS sont perturbés depuis le 30 novembre. L'hébergement web et la messagerie, eux, fonctionnent. Aucun vol de données clients n'est confirmé à ce stade. Des médias allemands affirment que des identifiants d'administration auraient été volés dès fin octobre, mais IONOS ne l'a pas confirmé. Ce qu'il faut retenir : IONOS est souvent présenté comme l'alternative européenne aux clouds américains. Souverain ne veut pas dire invulnérable. Le risque fournisseur et les plans de continuité reviennent sur la table des DSI.
+
+Toujours en cyber, la liste des établissements financiers touchés s'allonge. Socram Banque, partenaire de la Macif et de la Maif, serait victime d'une attaque exposant des données bancaires de clients. La banque ne l'a pas confirmé publiquement pour l'instant. Primagaz, de son côté, confirme une fuite de données clients, liée à l'attaque contre son prestataire de courrier, Maileva. Encore une fois, la faille vient du sous-traitant. Les profils de RSSI et de gestion du risque tiers restent très demandés.
+
+Passons à la politique. Hier, au salon Adopt AI, au Grand Palais, Emmanuel Macron a appelé les entreprises à accélérer sur l'intelligence artificielle. Mais il a aussi lancé un message fort aux dirigeants : n'arrêtez pas d'embaucher des jeunes. Pour lui, remplacer les juniors par l'IA serait une grave erreur, notamment dans le droit, la finance et la comptabilité. La veille, à l'Élysée, huit industriels européens, dont Airbus, ASML, SAP, Siemens et Mistral AI, ont pris des engagements communs sur le calcul, les puces et l'IA industrielle. L'Élysée parle d'une trentaine de projets pour plus de trois milliards d'euros. Pour vous, c'est un excellent sujet avec les DRH : si l'IA fait le travail des juniors, qui formera les managers de demain ?
+
+Côté réglementation, une échéance de l'AI Act vient de tomber. Depuis août, les contenus générés par IA, textes, images, vidéos et sons, doivent être marqués, par un filigrane ou des métadonnées. Les systèmes déjà sur le marché avaient un délai de grâce de quatre mois : il vient d'expirer. Toute entreprise qui produit du contenu marketing ou de la relation client avec l'IA doit donc vérifier ses outils. La gouvernance de l'IA devient un vrai poste.
+
+Toujours dans l'IA, AWS va proposer Claude, le modèle d'Anthropic, directement dans les data centers de ses clients. Le client fournit l'espace et l'électricité, AWS installe et gère le matériel, dédié à ce seul client. C'est une première pour un modèle de ce niveau, et une réponse directe à la question de la souveraineté des données, pour les banques, la santé ou la défense. Prix et date de disponibilité ne sont pas encore connus.
+
+Un mot de business : Model ML, une jeune pousse qui crée des agents IA pour produire modèles financiers et présentations dans les banques et les cabinets de conseil, lève deux cent cinquante millions de dollars, pour une valorisation d'un milliard et demi.
+
+Côté nominations, Emmanuelle Coutureau devient directrice des systèmes d'information de Gi Group Holding France, le groupe de services RH, et entre au comité de direction.
+
+Vu d'ailleurs, enfin : après les États-Unis, l'Europe s'inquiète des progrès de l'IA et du quantique face au chiffrement. L'agence allemande de cybersécurité recommande de passer systématiquement au chiffrement post-quantique, quand le Royaume-Uni se veut plus serein, avec un objectif fixé à 2031.
+
+Votre phrase d'accroche pour vos rendez-vous : « Macron a dit aux patrons de ne pas arrêter d'embaucher des jeunes à cause de l'IA. Chez vous, l'IA sert-elle à remplacer les juniors, ou à les faire monter plus vite ? »
+
+C'était votre veille du vendredi. Excellente fin de semaine, et bon week-end, Ziryab.
