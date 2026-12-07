@@ -1,0 +1,17 @@
+Bonjour Ziryab, et bon début de semaine. Voici votre veille du lundi 7 décembre, qui couvre aussi le week-end.
+
+On commence par une annonce rare. Vendredi, Anthropic et OpenAI ont publié une déclaration commune. En testant leurs futurs modèles, leurs chercheurs ont trouvé, chacun de leur côté, des faiblesses dans certaines méthodes de chiffrement qui protègent Internet. Les failles ont été signalées au gouvernement américain, et les détails restent secrets. Selon les deux entreprises, les nouveaux standards dits post-quantiques ne sont pas touchés, et il n'y a pas de menace immédiate. Mais elles avancent la migration de leurs propres systèmes vers ces nouveaux standards au premier semestre 2027, alors qu'elle était prévue dans plusieurs années. Pour vos clients dans la banque, l'assurance ou les opérateurs d'importance vitale, le message est clair : la migration post-quantique devient un programme de direction générale. Et les profils qui savent la piloter sont rares.
+
+Toujours en cyber, en France cette fois. Gironde Numérique, le syndicat qui mutualise l'informatique de nombreuses collectivités girondines, a détecté une cyberattaque jeudi et suspendu quatre services. Un groupe de pirates revendique le vol de 1,7 téraoctet de données, avec des pièces d'identité, des avis d'imposition et des identifiants d'administration. Le syndicat confirme l'incident, mais pas encore le vol. Après le CHU de Bordeaux, c'est encore le secteur public girondin qui est touché. Une mutualisation, c'est pratique, mais une seule faille peut toucher des dizaines de communes d'un coup.
+
+Et la liste s'allonge : la plateforme Opaline Santé signale une fuite concernant plus de 200 000 professionnels de santé. Les transports nantais Naolib et l'équipementier Thule signalent aussi des fuites de données clients. Beaucoup de ces incidents passent par des plateformes ou des prestataires. Le risque fournisseur reste le sujet cyber numéro un.
+
+Côté business, OpenAI marque le pas. Selon le Wall Street Journal, son chiffre d'affaires annualisé stagne autour de 50 milliards de dollars depuis deux mois, environ 20 % sous ses objectifs internes. En cause : l'accueil mitigé de son dernier modèle, et la concurrence de Google et d'Anthropic. OpenAI aurait aussi du mal à boucler une levée de 20 milliards. Résultat, vendredi, Nvidia a perdu 8 % en bourse. À retenir pour vos rendez-vous : le marché de l'IA n'a plus un seul gagnant. Les DSI ont intérêt à travailler avec plusieurs fournisseurs de modèles, et à recruter des profils capables de piloter cette stratégie.
+
+Autre signal, à prendre avec prudence car rien n'est confirmé : selon la presse coréenne, Samsung négocierait le rachat de Modexus, un spécialiste du refroidissement des data centers, pour environ 15 milliards de dollars. Le refroidissement et l'énergie deviennent le vrai goulet d'étranglement de l'IA.
+
+Vu d'ailleurs, enfin : au Royaume-Uni, la cheffe du MI6 a prononcé vendredi un discours public. Elle prévient qu'il faut s'attendre à une période de perturbations cyber larges et complexes, parce que l'IA accélère la découverte de failles. Elle demande aux développeurs d'IA de faire tester leurs modèles avant leur sortie, avec cette formule : un modèle publié ne peut pas être rappelé.
+
+Votre phrase d'accroche pour vos rendez-vous : « Anthropic et OpenAI viennent d'avancer leur migration post-quantique à 2027. Et vous, votre chiffrement, il est prévu pour quand ? »
+
+C'était votre veille du lundi. Bonne semaine, Ziryab, et à demain.

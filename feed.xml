@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Chiffrement : l&#x27;alerte d&#x27;Anthropic et OpenAI</title>
+      <description>Chiffrement et post-quantique ; cyberattaque de Gironde Numérique ; OpenAI sous ses objectifs</description>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 +0000</pubDate>
+      <guid isPermaLink="false">veille-2026-12-07.mp3</guid>
+      <enclosure url="https://ziryabus.github.io/veille-podcast/episodes/2026-12-07.mp3" length="1180224" type="audio/mpeg"/>
+      <itunes:duration>196</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Récap de la semaine du 30 novembre au 4 décembre</title>
       <description>Vague cyber en France (BRED, IONOS, CHU de Bordeaux), re:Invent d&#x27;AWS, Anthropic ralentit et l&#x27;IA se régule</description>
       <pubDate>Sat, 05 Dec 2026 07:00:00 +0000</pubDate>
