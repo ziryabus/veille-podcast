@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Faille Exchange, Mégalis Bretagne et agents IA</title>
+      <description>Faille Exchange exploitée ; cyberattaque revendiquée contre Mégalis Bretagne ; alliance pour l&#x27;interopérabilité des agents IA.</description>
+      <pubDate>Tue, 08 Dec 2026 07:00:00 +0000</pubDate>
+      <guid isPermaLink="false">veille-2026-12-08.mp3</guid>
+      <enclosure url="https://ziryabus.github.io/veille-podcast/episodes/2026-12-08.mp3" length="1569888" type="audio/mpeg"/>
+      <itunes:duration>261</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Chiffrement : l&#x27;alerte d&#x27;Anthropic et OpenAI</title>
       <description>Chiffrement et post-quantique ; cyberattaque de Gironde Numérique ; OpenAI sous ses objectifs</description>
       <pubDate>Mon, 07 Dec 2026 07:00:00 +0000</pubDate>
