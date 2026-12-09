@@ -1,0 +1,23 @@
+Bonjour Ziryab. Nous sommes le mercredi 9 décembre, et voici votre veille du jour. Au programme : Bruxelles serre la vis à Amazon et Microsoft dans le cloud, un Patch Tuesday géant, et l'IA interdite de casser le chiffrement.
+
+On commence par la grande nouvelle européenne. Mardi, la Commission a placé Amazon Web Services et Microsoft Azure sous le régime des contrôleurs d'accès du règlement sur les marchés numériques, le DMA. Bruxelles estime que leurs technologies propriétaires rendent difficile un changement de fournisseur, et que l'IA renforce encore leur domination. Ils ont six mois pour se mettre en règle, sous peine d'amendes jusqu'à dix pour cent de leur chiffre d'affaires mondial. Google Cloud est épargné, ce que Microsoft conteste. Et Amazon annonce un recours. Pourquoi c'est important pour vous ? C'est un levier inédit pour les DSI : portabilité, interopérabilité et sortie du cloud vont devenir plus faciles à exiger. Les profils capables de piloter le multicloud et les renégociations de contrats vont être recherchés.
+
+Passons à la cyber. Microsoft a publié son Patch Tuesday de décembre : plus de mille trois cents failles corrigées, dont cent cinq critiques. C'est l'un des plus gros de l'histoire. Une faille d'Azure API Management est déjà exploitée : le correctif existe, mais il faut aussi changer les clés d'API. Et la faille d'Outlook Web Access sur Exchange, dont je vous parlais hier, n'a toujours pas de correctif. Pour les équipes d'exploitation, c'est un mois chargé avant les fêtes.
+
+En France, la clinique privée Bizet, à Paris, a subi une cyberattaque avec demande de rançon dans la nuit de dimanche à lundi. Selon France Inter, près de cent cinquante opérations ont été annulées, sur deux jours. Personne n'a revendiqué l'attaque, et aucun vol de données n'est confirmé. Après le CHU de Bordeaux, c'est cette fois le privé qui est touché. Les cliniques vont devoir structurer leur DSI et recruter de vrais RSSI.
+
+Chez nos voisins belges, l'Université libre de Bruxelles est paralysée depuis lundi. Le réseau est coupé, les cours en ligne sont indisponibles, sans date de retour. Aucun vol de données n'est confirmé pour l'instant.
+
+Côté intelligence artificielle, Anthropic a changé ses règles d'utilisation mardi. Il est désormais interdit d'utiliser Claude pour mettre au point des méthodes capables de casser le chiffrement, classique ou post-quantique. Ajouter du chiffrement à une application reste bien sûr permis. Cela fait suite à l'alerte commune d'Anthropic et d'OpenAI samedi, et aux informations de Reuters sur une NSA qui veut encadrer ces recherches. Le message pour vos clients : la migration post-quantique devient un chantier de direction générale, et les RSSI qui la maîtrisent seront très demandés.
+
+Une citation forte maintenant, celle d'Anne Rigail, directrice générale d'Air France, rapportée par LeMagIT : « Pour la première fois, mon directeur financier ne veut pas couper dans l'IT. » Air France compte une centaine de cas d'usage de l'IA, avec un retour annoncé de dix euros par euro investi. Un outil d'optimisation du réseau, développé pour deux cent mille euros, aurait rapporté trente millions en deux mois. Mais elle prévient : les coûts d'exécution de l'IA sont le nouveau cauchemar des DSI. Les profils qui savent piloter ces coûts prennent de la valeur.
+
+Côté emploi, aux États-Unis, le cabinet Challenger attribue à l'IA vingt et un mille suppressions de postes prévues en novembre, soit vingt-huit pour cent du total. Mais une enquête auprès de mille DRH montre que près de six sur dix reconnaissent avoir exagéré le rôle de l'IA, plus facile à justifier que des raisons financières. Un bon sujet à aborder avec les DRH.
+
+Et une levée de fonds : la start-up polonaise Viktor, qui propose un employé IA à qui l'on confie des tâches dans Slack ou Teams, lève cent millions de dollars, pour une valorisation de deux milliards.
+
+Un mot de ce qui se passe ailleurs. En Australie, la poste nationale annonce une fuite touchant environ cinq millions de clients, et le distributeur Woolworths a suspendu ses ventes en ligne après une attaque. Le pays subit une véritable série noire.
+
+Pour finir, votre phrase d'accroche du jour : « Bruxelles vient de classer AWS et Azure comme contrôleurs d'accès du cloud. Avez-vous prévu de renégocier vos contrats, ou de préparer une porte de sortie ? »
+
+Bonne journée Ziryab, et à demain.
