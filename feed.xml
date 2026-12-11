@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>IA et licenciements : Bruxelles pose ses règles</title>
+      <description>Quality Jobs Act européen ; fraudes au chômage attribuées à l&#x27;IA aux États-Unis ; Google ouvre Gemini Agent à Claude</description>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 +0000</pubDate>
+      <guid isPermaLink="false">veille-2026-12-11.mp3</guid>
+      <enclosure url="https://ziryabus.github.io/veille-podcast/episodes/2026-12-11.mp3" length="1341936" type="audio/mpeg"/>
+      <itunes:duration>223</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Terraform Cloud piraté, QuickBooks dans Claude</title>
       <description>HashiCorp suspend Terraform Cloud, QuickBooks dans Claude, Nvidia et Spotify</description>
       <pubDate>Thu, 10 Dec 2026 07:00:00 +0000</pubDate>

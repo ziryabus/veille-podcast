@@ -1,0 +1,21 @@
+Bonjour Ziryab, nous sommes le vendredi 11 décembre, et voici votre veille techno.
+
+On commence par un sujet qui parle autant aux DRH qu'aux DSI. La Commission européenne prépare un règlement sur les emplois de qualité, le Quality Jobs Act. Son idée phare, résumée par la commissaire Roxana Mînzatu : la décision finale de licencier doit toujours revenir à un être humain, jamais à une IA seule. Le texte encadrerait aussi les algorithmes utilisés pour recruter, évaluer les performances ou sanctionner, et les salariés pourraient contester une décision prise par une machine. Attention, rien n'est adopté : les syndicats européens demandent même de reporter le projet, et une communication de la Commission est attendue mardi prochain. Pour vous, c'est un excellent sujet d'ouverture : les outils RH dopés à l'IA vont devoir être traçables et explicables, et il faudra des profils capables de les gouverner, à la frontière de la data, de la conformité et des RH.
+
+Passons à la cyber. Aux États-Unis, au moins dix-sept États ont vu leurs portails d'allocations chômage attaqués depuis le 4 décembre, et sept les ont carrément coupés. La méthode : des demandes déposées au nom de personnes décédées, ou des coordonnées bancaires modifiées sur des dossiers existants pour détourner les versements. Un responsable cité par l'agence AP attribue ces attaques à des outils d'IA. Ce point n'est pas confirmé, et aucun groupe n'est identifié, mais le ministère du Travail a ouvert une enquête pénale. Le message est clair : l'IA industrialise la fraude à l'identité. Assureurs, mutuelles, banques, collectivités, tous ceux qui versent de l'argent en ligne vont devoir revoir leurs contrôles.
+
+Plus près de nous, en Belgique, hey!, la marque à bas prix d'Orange, a confirmé le vol des données d'environ trente mille clients : identité, adresse, date de naissance, et même numéro de carte d'identité. Détail qui fâche : ces données dataient de 2021 à début 2023. Autrement dit, des informations anciennes étaient encore accessibles. La durée de conservation des données redevient un sujet de DSI, pas seulement de juriste.
+
+Et un point rapide sur Terraform Cloud, dont je vous parlais hier : le service de HashiCorp est toujours suspendu, sans date de reprise. HashiCorp conseille de vérifier les journaux, de figer les versions et de suspendre les mises à jour automatiques.
+
+Côté intelligence artificielle, Google ouvre son agent d'entreprise, Gemini Agent, aux modèles Claude d'Anthropic, et ceux d'OpenAI doivent suivre la semaine prochaine. Google lance aussi les Gemini Minis, de petits assistants spécialisés pour une personne ou une équipe. Ce qu'il faut retenir : même les géants acceptent que leurs clients mélangent les modèles. Pour une DSI, la vraie question n'est plus quel modèle choisir, mais quelle plateforme gouverne les agents, les droits d'accès et les coûts.
+
+Dans la même veine, Alex Holt, ancien vice-président du conseil d'Accenture, lance Punctua, soutenu par Anthropic et le fonds Lightspeed, pour aider les grandes entreprises à intégrer l'IA au cœur de leurs opérations. Les éditeurs d'IA financent désormais leurs propres intégrateurs : un nouveau type de partenaire va frapper à la porte des DSI, à côté des ESN classiques.
+
+Côté business, Exa, une start-up qui construit un moteur de recherche pensé pour les agents IA plutôt que pour les humains, lève cinq cents millions de dollars et vaut désormais sept milliards. Sa valorisation a triplé en sept mois. L'argent suit les briques qui font tourner les agents.
+
+Un regard ailleurs pour finir : en Suisse, l'éditeur de logiciels de gestion Abacus a subi une cyberattaque qui, selon lui, a utilisé des technologies d'IA. Des serveurs internes ont été coupés et des clients sont perturbés, même si l'éditeur assure que son ERP n'est pas visé.
+
+Votre phrase d'accroche pour vos rendez-vous : « Bruxelles veut qu'aucune IA ne décide seule d'un licenciement. Dans votre entreprise, qui saurait aujourd'hui expliquer comment vos outils RH notent ou trient les candidats ? »
+
+Merci de votre écoute, Ziryab, et bon week-end !
