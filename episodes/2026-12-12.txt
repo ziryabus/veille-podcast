@@ -1,0 +1,73 @@
+Bonjour Ziryab, voici le récap de la semaine. Nous sommes le samedi 12 décembre, et nous revenons sur les nouvelles du 7 au 11 décembre. Au programme : Bruxelles qui serre la vis aux géants du cloud, une semaine noire pour la chaîne logicielle avec Terraform et Exchange, et une intelligence artificielle d'entreprise qui devient résolument multi-fournisseurs.
+
+Commençons par la semaine en trois lignes.
+
+Un : Bruxelles frappe sur deux fronts. Amazon Web Services et Microsoft Azure deviennent des « contrôleurs d'accès » du cloud au titre du règlement sur les marchés numériques. Et la Commission prépare un texte qui interdirait qu'une intelligence artificielle décide seule d'un licenciement.
+
+Deux : la chaîne logicielle cède encore. Le service Terraform Cloud de HashiCorp est à l'arrêt depuis mercredi, et la faille d'Exchange exploitée depuis le 6 décembre n'a toujours pas de correctif.
+
+Trois : Google ouvre son agent d'entreprise aux modèles Claude, Intuit ouvre sa comptabilité à Claude, et quatre géants s'allient pour faire dialoguer les agents. Le temps du modèle unique est terminé.
+
+Passons maintenant aux dix infos les plus marquantes.
+
+Première info : le cloud entre dans le viseur du DMA. Mardi 8 décembre, la Commission européenne a placé AWS et Azure sous les obligations renforcées du règlement sur les marchés numériques. Son raisonnement : leurs technologies propriétaires rendent difficile un changement de fournisseur, et leurs investissements massifs dans l'intelligence artificielle renforcent encore leur position. Les deux groupes ont six mois pour se mettre en conformité, sous peine d'amendes allant jusqu'à dix pour cent de leur chiffre d'affaires mondial. Google Cloud, troisième du marché, n'est pas visé, ce que Microsoft conteste. Amazon juge la décision erronée et ira devant la justice européenne.
+Pourquoi c'est important pour vous ? Parce que c'est un levier de négociation inédit pour les DSI. Portabilité des données, interopérabilité, conditions de sortie : tout cela va devenir plus facile à exiger. Les profils capables de piloter une stratégie multicloud et de renégocier des contrats pluriannuels vont être recherchés.
+
+Deuxième info : Terraform Cloud à l'arrêt. HashiCorp, filiale d'IBM, a suspendu mercredi son service HCP Terraform, utilisé par des milliers d'équipes pour piloter leur infrastructure cloud. Tout est parti le 5 décembre : des comptes automatisés de l'éditeur sur GitHub ont été compromis et ont servi à pousser du code malveillant pour voler des secrets. Dans sa mise à jour de vendredi soir, HashiCorp indique que le service reste suspendu, sans date de reprise. Seul un petit nombre de clients aurait été touché, et ils ont été prévenus directement. Les versions installées chez les clients ne sont pas concernées. Mais le silence de l'éditeur agace : selon le site The Stack, des clients étudient déjà des alternatives.
+Pourquoi c'est important pour vous ? Parce qu'un outil qui détient les clés du cloud de l'entreprise vient de tomber par sa chaîne d'approvisionnement. La sécurité des outils DevOps et la dépendance à un éditeur unique deviennent des sujets de comité de direction. C'est un bon angle pour parler de RSSI capables de piloter le risque fournisseurs.
+
+Troisième info : Exchange, toujours sans correctif. La faille d'Outlook Web Access, notée 9,3 sur 10, est exploitée depuis le 6 décembre. Un simple e-mail piégé suffit pour agir dans la session de la victime. Microsoft n'a publié qu'une mesure d'urgence, qui casse d'ailleurs certaines fonctions de la messagerie web, et promet un correctif sans date. Les versions 2016 et 2019, en fin de support, ne seront pas corrigées du tout. Dans le même temps, le Patch Tuesday de décembre a été l'un des plus gros de l'histoire, avec plus de mille trois cents failles corrigées, dont une faille d'Azure déjà exploitée.
+Pourquoi c'est important pour vous ? Beaucoup d'ETI, d'hôpitaux et de collectivités font encore tourner ces vieilles versions. La dette technique devient un risque immédiat, juste avant les fêtes, quand les équipes d'exploitation sont déjà saturées.
+
+Quatrième info : le Quality Jobs Act. La Commission européenne prépare un règlement sur les emplois de qualité. Selon la commissaire Roxana Mînzatu, une intelligence artificielle ne pourrait pas décider seule d'un licenciement. Le texte encadrerait aussi les algorithmes utilisés pour recruter, évaluer ou sanctionner, et les salariés pourraient contester une décision prise par une machine. Les syndicats européens demandent de retravailler le projet. Une communication de la Commission est attendue le 15 décembre. Rien n'est adopté à ce stade.
+Pourquoi c'est important pour vous ? C'est un sujet commun aux DRH et aux DSI. Les outils RH dopés à l'intelligence artificielle devront être traçables et contestables. Il faudra des profils à la croisée de la data, de la conformité et des ressources humaines.
+
+Cinquième info : le chiffrement face à l'intelligence artificielle. Le 5 décembre, Anthropic et OpenAI ont publié une déclaration commune : en testant des modèles non publiés, leurs chercheurs ont trouvé des faiblesses dans certaines méthodes de chiffrement qui protègent Internet. Les nouveaux standards post-quantiques ne sont pas touchés, et il n'y aurait pas de menace immédiate. Mais les deux entreprises avancent la migration post-quantique de leurs propres systèmes au premier semestre 2027. Trois jours plus tard, Anthropic a interdit l'usage de Claude pour mettre au point des méthodes de cassage du chiffrement.
+Pourquoi c'est important pour vous ? Quand les deux leaders de l'IA avancent leur calendrier de plusieurs années, la banque, l'assurance et les opérateurs d'importance vitale vont devoir suivre. La migration post-quantique devient un programme de direction générale, avec des profils rares à recruter en 2027.
+
+Sixième info : la vague cyber continue en France. Gironde Numérique, qui mutualise l'informatique de nombreuses collectivités girondines, a confirmé une intrusion avec extraction de données. Le même groupe de pirates revendique une attaque contre Mégalis Bretagne, qui sert plus de deux mille entités publiques ; rien n'est vérifié à ce stade et le syndicat n'a pas communiqué. À Paris, la clinique Bizet a annulé près de cent cinquante opérations après une attaque avec demande de rançon. Et en Belgique, le réseau de l'Université libre de Bruxelles est coupé depuis lundi.
+Pourquoi c'est important pour vous ? Les structures de mutualisation et les établissements de santé concentrent le risque. Une seule faille touche des dizaines de communes ou des milliers de patients. Ces organisations cherchent des DSI et des RSSI capables de piloter une crise, pas seulement de protéger un système.
+
+Septième info : Google ouvre son agent d'entreprise aux modèles Claude. Les administrateurs de Gemini Agent peuvent désormais y autoriser les modèles d'Anthropic, et ceux d'OpenAI doivent arriver en préversion la semaine prochaine. En parallèle, selon Bloomberg, Nvidia, Microsoft, OpenAI et Notion s'engagent à soutenir des standards pour que les agents de différents éditeurs partagent données et contexte.
+Pourquoi c'est important pour vous ? Les grands éditeurs acceptent que les entreprises mélangent les modèles. Ce qui compte désormais pour une DSI, c'est la plateforme qui gouverne les agents, les droits et les coûts. Un nouveau rôle se dessine : l'architecte des agents IA de l'entreprise.
+
+Huitième info : l'intelligence artificielle agit dans les logiciels métier. Intuit et Anthropic ont lancé des modules qui permettent d'utiliser la comptabilité QuickBooks depuis Claude : classer les transactions, rapprocher les comptes, gérer les factures. Pour la première fois, Intuit laisse un partenaire IA agir directement dans le grand livre, avec une validation humaine de chaque modification. Et vendredi, Databricks a lancé des agents spécialisés pour la finance : risque de crédit, trésorerie, lutte anti-blanchiment, souscription d'assurance.
+Pourquoi c'est important pour vous ? Les directeurs financiers et les directions des risques vont demander aux DSI des règles claires sur ce que les agents ont le droit de faire. Un excellent sujet de conversation avec les DAF.
+
+Neuvième info : Air France et l'IA rentable. À l'événement AdoptAI, la directrice générale Anne Rigail a détaillé une centaine de cas d'usage, avec un retour annoncé de dix euros par euro investi. Un outil d'optimisation du réseau, développé pour deux cent mille euros, aurait généré trente millions d'euros de valeur en deux mois. Sa phrase marquante : « Pour la première fois, mon DAF ne veut pas couper dans l'IT. » Mais elle prévient aussi que les coûts d'exécution de l'intelligence artificielle sont le nouveau cauchemar des DSI.
+Pourquoi c'est important pour vous ? Quand une direction générale parle ainsi, le budget IT redevient un investissement. Les profils qui savent piloter les coûts de l'IA, le FinOps appliqué à l'intelligence artificielle, prennent de la valeur.
+
+Dixième info : l'emploi et l'intelligence artificielle. Aux États-Unis, selon le cabinet Challenger, l'IA a été citée dans vingt-huit pour cent des suppressions de postes annoncées en novembre, soit près de vingt et un mille, contre à peine mille trois cents en octobre. Une enquête auprès de DRH relativise : beaucoup admettent exagérer le rôle de l'IA, plus facile à défendre que des raisons financières. Spotify, de son côté, supprime quatre cents postes et regroupe son ingénierie autour de six pôles mondiaux. Et l'argent afflue vers les agents : le polonais Viktor lève cent millions de dollars, et Exa, le moteur de recherche conçu pour les agents, lève cinq cents millions.
+Pourquoi c'est important pour vous ? C'est un sujet idéal avec les DRH : l'IA sert souvent de justification, mais la vraie question est la refonte des métiers et des organisations tech.
+
+Prenons maintenant un peu de recul, avec trois tendances de fond.
+
+Première tendance : le risque fournisseur est devenu le sujet cyber numéro un. Mixpanel, Terraform Cloud, Exchange en fin de support : cette semaine, les incidents sont venus d'outils tiers ou de logiciels non maintenus, bien plus que d'attaques frontales.
+
+Deuxième tendance : l'Europe régule le cœur du système d'information. Le cloud avec le DMA et le futur règlement sur le cloud et l'IA, les ressources humaines avec le Quality Jobs Act. Les choix technologiques deviennent des sujets de conformité.
+
+Troisième tendance : l'intelligence artificielle quitte le chat pour agir. Dans la comptabilité, la finance, Slack ou Teams, les agents passent à l'action. La question n'est plus de choisir un modèle, mais de savoir qui gouverne ce que font les agents, et à quel coût.
+
+Voyons maintenant ce qui se passe ailleurs dans le monde.
+
+Au Royaume-Uni, la cheffe du MI6, Blaise Metreweli, a prévenu qu'il faut s'attendre à une période de perturbations cyber larges et complexes, car l'IA accélère la découverte de failles. Elle demande que les modèles soient testés de manière indépendante avant leur sortie. Sa formule : « Un modèle publié ne peut pas être rappelé. »
+
+En Australie, la poste nationale annonce une fuite touchant environ cinq millions de clients, et le distributeur Woolworths a suspendu ses ventes en ligne. Au Royaume-Uni, la plateforme d'investissement Hargreaves Lansdown a aussi été touchée. La série d'attaques contre les grands noms de la finance et de la distribution se poursuit.
+
+Aux États-Unis, au moins dix-sept États ont vu leurs portails d'allocations chômage visés par des fraudes, qu'un responsable attribue à des outils d'IA. Ce point n'est pas confirmé, mais le ministère du Travail a ouvert une enquête pénale.
+
+En Suisse enfin, l'éditeur de logiciels de gestion Abacus affirme avoir subi une cyberattaque utilisant l'intelligence artificielle, avec plusieurs serveurs coupés et des clients perturbés.
+
+Côté mouvements de dirigeants. Chez Nvidia, Jensen Huang, réintégré comme PDG, voit son salaire de base ramené à un dollar jusqu'à fin 2028, et la directrice financière Colette Kress, qui avait assuré l'intérim, reçoit vingt millions de dollars en actions. Alex Holt, ancien vice-président du conseil chez Accenture, lance Punctua, un intégrateur d'IA soutenu par Anthropic. Et pour rappel, Emmanuelle Coutureau a été nommée DSI de Gi Group en France. Peu d'autres nominations de DSI ont été publiées cette semaine.
+
+À surveiller la semaine prochaine. Le 15 décembre, la communication de la Commission européenne sur le Quality Jobs Act. L'arrivée des modèles d'OpenAI dans l'agent de Google. Chez HashiCorp, une date de reprise pour Terraform Cloud et des conclusions sur un éventuel vol de données. Chez Microsoft, le correctif définitif pour Exchange. Et la confirmation, ou non, des attaques revendiquées contre Mégalis Bretagne et Nestlé.
+
+Pour terminer, trois phrases d'accroche pour vos rendez-vous.
+
+Première phrase : « Bruxelles vient de classer AWS et Azure comme contrôleurs d'accès du cloud. C'est le bon moment pour renégocier : qui chez vous a la main sur ces contrats ? »
+
+Deuxième phrase : « Terraform Cloud est à l'arrêt depuis mercredi. Savez-vous quels outils détiennent les clés de votre cloud, et ce qui se passe s'ils tombent ? »
+
+Troisième phrase : « Air France dit que les coûts d'exécution de l'IA sont le nouveau cauchemar des DSI. Chez vous, qui tient ce budget ? »
+
+C'était le récap de la semaine. Merci de votre écoute, Ziryab, et bon week-end.
