@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>IA et cyberattaques en série</title>
+      <description>Attaques IA contre l&#x27;administration américaine, agents de codage piratés, ClickHouse à 25 milliards</description>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 +0000</pubDate>
+      <guid isPermaLink="false">veille-2026-12-15.mp3</guid>
+      <enclosure url="https://ziryabus.github.io/veille-podcast/episodes/2026-12-15.mp3" length="1496160" type="audio/mpeg"/>
+      <itunes:duration>249</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Bercy attaqué, OpenAI ralentit</title>
       <description>Intrusion au Trésor, ventes entreprise d&#x27;OpenAI en baisse, Chrome et les certificats P-256</description>
       <pubDate>Mon, 14 Dec 2026 07:00:00 +0000</pubDate>

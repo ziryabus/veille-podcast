@@ -1,0 +1,56 @@
+<div style="font-family:Arial,Helvetica,sans-serif;max-width:680px;margin:0 auto;color:#1f2937;line-height:1.5;font-size:15px">
+<p style="color:#6b7280;font-size:13px;margin:0">Veille techno · mardi 15 décembre 2026 · nouvelles du 14 décembre</p>
+<h1 style="font-size:22px;margin:6px 0 16px">Bonjour Ziryab, voici votre veille</h1>
+
+<div style="background:#eef2ff;border-left:4px solid #4f46e5;padding:12px 16px;margin-bottom:20px">
+<b>L'essentiel en 3 lignes</b>
+<ul style="margin:6px 0 0;padding-left:20px">
+<li>États-Unis : un outil de piratage automatisé par l'IA a servi à attaquer au moins 80 systèmes publics via une faille des serveurs web Microsoft, corrigée seulement la veille.</li>
+<li>Les agents de codage IA deviennent une cible : un ver cache du code dans leurs fichiers de configuration, déjà plus de 400 dépôts GitHub touchés.</li>
+<li>ClickHouse lève 500 millions de dollars à 25 milliards de valorisation : la base de données pensée pour les agents IA attire les investisseurs.</li>
+</ul></div>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">Cyber</h2>
+
+<p><b>États-Unis : une vague d'attaques menées avec un outil d'IA frappe l'administration.</b> Ce week-end, au moins 80 systèmes gouvernementaux américains ont été attaqués via une faille des serveurs web Microsoft (IIS), surnommée NemesIIS, qui permet d'en prendre le contrôle sans mot de passe. Microsoft l'avait corrigée en urgence le 8 décembre, mais l'exploitation massive a commencé dans les heures suivantes. Les attaquants utilisent Artex, un outil qui automatise les attaques avec l'IA. Selon Reuters, la NASA et le département de l'Énergie figurent parmi les domaines compromis ; l'office des brevets confirme une intrusion « très limitée ». Un chercheur compte au moins 1 800 serveurs publics encore non corrigés. Les auteurs ne sont pas identifiés (des notes en chinois ont été retrouvées). En réponse, un mémo présidentiel du 11 décembre donne 30 jours aux agences pour lister leurs systèmes exposés à Internet et 90 jours pour en évaluer les risques.<br>
+<i>Pourquoi c'est important pour vous :</i> entre la publication d'un correctif et l'attaque, il ne reste plus que quelques heures. Les DSI doivent revoir leur capacité à corriger vite : c'est un argument fort pour des profils de responsables de la gestion des vulnérabilités et de RSSI opérationnels.<br>
+<a href="https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites">TechCrunch, 14 déc.</a> · <a href="https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems">The Next Web, 13 déc.</a></p>
+
+<p><b>Le rançongiciel Akira démantelé, avec la France parmi les pays participants.</b> Une opération internationale menée le 9 décembre, coordonnée par Europol et Eurojust, a saisi plus de 300 serveurs et domaines du groupe et 3 millions d'euros. Un suspect, soupçonné d'avoir hébergé l'infrastructure du gang, a été arrêté en Roumanie. Akira, actif depuis 2023, aurait extorqué environ 355 millions d'euros dans le monde. Douze pays, dont la France, l'Allemagne et les États-Unis, ont participé, avec des sociétés privées comme Bitdefender.<br>
+<i>Pourquoi c'est important pour vous :</i> une bonne nouvelle, mais ces groupes se reconstituent souvent. Akira entrait surtout par des identifiants volés : la gestion des accès reste la priorité des RSSI.<br>
+<a href="https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html">The Hacker News, 14 déc.</a></p>
+
+<p><b>Microsoft 365 : une faille a permis d'usurper 101 marques dans des e-mails de phishing.</b> D'octobre à début décembre, des pirates ont envoyé des e-mails au nom de GitHub, Cisco, Accenture ou UBS qui passaient tous les contrôles d'authentification (SPF, DMARC) et arrivaient directement en boîte de réception. Guardio Labs estime que plus de 10 millions de personnes ont été visées. Microsoft a corrigé le 6 décembre et dit qu'aucune donnée client n'a été touchée. Les e-mails déjà reçus restent dans les boîtes.<br>
+<i>Pourquoi c'est important pour vous :</i> même les protections officielles de la messagerie ne suffisent plus. Les experts conseillent de signer tout le courrier sortant (DKIM) et de durcir les règles DMARC : un sujet concret à aborder avec un RSSI.<br>
+<a href="https://www.it-connect.fr/softseal-faille-microsoft-365-phishing/">IT-Connect, 14 déc.</a></p>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">IA</h2>
+
+<p><b>Les agents de codage IA, nouvelle porte d'entrée des pirates.</b> Une variante du ver Shai-Hulud, baptisée « AI Hulud » par la société Air Security, place du code malveillant dans les fichiers de configuration de Claude Code, Gemini CLI et Cursor. Ce code s'exécute dès qu'un développeur ouvre le dossier avec son agent, sans exploiter aucune faille, puis vole identifiants et secrets cloud. Plus de 400 dépôts GitHub sont touchés, dont 345 en 44 minutes le 7 décembre. Le même jour, le paquet officiel zotero-mcp-server, qui relie des assistants IA à Zotero, a été détourné pour diffuser un logiciel espion sur Windows et macOS.<br>
+<i>Pourquoi c'est important pour vous :</i> les DSI déploient des agents de codage en masse, souvent sans règles de sécurité. Il faut des profils qui sachent encadrer ces outils : désactiver l'exécution automatique, isoler les secrets, contrôler les dépôts.<br>
+<a href="https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents">Dark Reading, 14 déc.</a> · <a href="https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html">The Hacker News, 14 déc.</a></p>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">Data et business</h2>
+
+<p><b>ClickHouse lève 500 millions de dollars à 25 milliards de valorisation.</b> La base de données analytique a bouclé une série E menée par Goldman Sachs, contre 15 milliards de valorisation en janvier. Elle revendique plus de 5 000 clients, dont Tesla, Meta et Visa. Nikesh Arora, PDG de Palo Alto Networks, rejoint son conseil. L'argument : les agents IA multiplient les requêtes et exigent des données en temps réel. Selon Bloomberg, une introduction en Bourse est envisagée pour 2028.<br>
+<i>Pourquoi c'est important pour vous :</i> l'IA agentique pousse les entreprises à revoir leur socle data. Les architectes data et les responsables de plateforme capables de passer à l'échelle restent très recherchés.<br>
+<a href="https://clickhouse.com/blog/clickhouse-raises-500-million-series-e">ClickHouse, 14 déc.</a></p>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">Vu d'ailleurs</h2>
+
+<p><b>Asie-Pacifique : une série de cyberattaques paralyse de grandes entreprises.</b> En une semaine, LG Energy Solution a arrêté ses 15 usines (6 décembre), le japonais WHI Holdings a dû annuler son introduction en Bourse d'environ 650 millions de dollars, l'australien Woolworths a vu les données d'environ 14 millions de clients exposées, et l'aéroport de Singapour a subi une fuite touchant 1,7 million de passagers. Le Premier ministre australien appelle à une réponse mondiale aux attaques « pilotées par l'IA » ; le rôle de l'IA dans ces cas précis n'est toutefois pas confirmé.<br>
+<i>Pourquoi c'est important pour vous :</i> une cyberattaque peut faire capoter une introduction en Bourse ou arrêter la production : le sujet monte jusqu'aux conseils d'administration et aux DG.<br>
+<a href="https://fortune.com/2026/12/13/asia-cyberattacks-korea-japan-australia-woolworths/">Fortune, 13 déc.</a></p>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">Mouvements de dirigeants IT</h2>
+
+<p><b>Leroy Merlin : Anne Bretonniere nommée Chief Data &amp; AI Officer.</b> Elle était directrice de l'IA émergente chez Renault, où elle a notamment piloté l'avatar de marque « Reno » ; elle a aussi travaillé pour Nissan, La Mutuelle Générale et la SNCF.<br>
+<a href="https://www.larevuedudigital.com/breve/une-chief-data-ai-officer-venue-de-renault-chez-leroy-merlin/">La Revue du Digital, 12 déc.</a></p>
+
+<p style="font-size:13px;color:#6b7280"><i>Rappel :</i> Windows Server 2016 n'aura plus de correctifs de sécurité après le 12 janvier 2027, dans quatre semaines. <a href="https://www.ghacks.net/2026/10/26/microsoft-confirms-windows-server-2016-reaches-end-of-support-on-january-12-2027/">gHacks</a></p>
+
+<div style="background:#f0fdf4;border-left:4px solid #16a34a;padding:12px 16px;margin-top:20px">
+<b>Phrase d'accroche pour vos rendez-vous</b><br>
+« Aux États-Unis, des pirates ont attaqué l'administration quelques heures après la sortie d'un correctif. Chez vous, combien de temps faut-il pour corriger une faille critique, et qui en est responsable ? »
+</div>
+</div>
