@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Cloudflare, faille Microsoft et agents IA</title>
+      <description>Contrat géant de Cloudflare ; Trend Micro touché par la faille Microsoft ; WhatsApp ouvert aux agents IA concurrents</description>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
+      <guid isPermaLink="false">veille-2026-12-16.mp3</guid>
+      <enclosure url="https://ziryabus.github.io/veille-podcast/episodes/2026-12-16.mp3" length="1323936" type="audio/mpeg"/>
+      <itunes:duration>220</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>IA et cyberattaques en série</title>
       <description>Attaques IA contre l&#x27;administration américaine, agents de codage piratés, ClickHouse à 25 milliards</description>
       <pubDate>Tue, 15 Dec 2026 07:00:00 +0000</pubDate>
