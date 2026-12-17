@@ -1,0 +1,21 @@
+Bonjour Ziryab, nous sommes le jeudi 17 décembre, et voici votre veille.
+
+On commence par la grande nouvelle réglementaire française : NIS 2 est enfin dans la loi. Après l'Assemblée nationale lundi, le Sénat a adopté mardi la loi dite « Résilience », qui transpose la directive européenne avec plus de deux ans de retard. Environ quinze mille entreprises, réparties dans dix-huit secteurs, et près de mille cinq cents collectivités sont concernées. Elles devront s'enregistrer auprès de l'ANSSI, appliquer des mesures de sécurité comme les sauvegardes, le chiffrement ou la double authentification, et déclarer leurs incidents graves sous vingt-quatre heures. Surtout, la direction générale doit approuver ces mesures et se former. Les amendes peuvent atteindre dix millions d'euros ou deux pour cent du chiffre d'affaires mondial, et un dirigeant pourra même être temporairement écarté. Il reste la promulgation, puis les décrets, sans date pour l'instant. Pour vous, c'est un signal fort : des milliers d'ETI et de collectivités vont chercher des RSSI et des responsables conformité en 2027.
+
+Restons sur la cybersécurité. Floa, la filiale de BNP Paribas spécialisée dans le paiement fractionné, a confirmé une fuite de données clients : noms, e-mails, et pour certains, IBAN. Particularité : l'auteur serait une personne interne à l'entreprise. Le Parisien évoque moins de quatre-vingt mille comptes, un chiffre que Floa n'a pas confirmé. La menace interne, souvent oubliée dans les plans cyber, revient donc sur la table, notamment dans la finance.
+
+Côté éditeurs, une faille notée dix sur dix chez SAP est activement exploitée. Elle permet de se connecter sans mot de passe comme n'importe quel utilisateur, administrateur compris, sur certains serveurs SAP. Le correctif existe depuis novembre, mais les attaques ont commencé ce mois-ci. Le même jour, Oracle a corrigé une faille critique vieille de vingt-quatre ans dans sa base de données. Le message est clair : l'ERP, cœur des grands groupes, est rarement mis à jour assez vite, et ce délai devient un sujet de direction générale.
+
+Dernier point cyber : l'Union européenne a sanctionné lundi une unité des Gardiens de la révolution iraniens. C'est elle qui, en octobre, avait piraté les systèmes de réfrigération d'environ sept cents supermarchés en France, dont Intermarché, Netto et Coopérative U. Bilan : au moins quinze incendies et des dizaines de millions d'euros de denrées perdues. L'informatique industrielle est devenue une cible d'État, et les profils capables de la protéger restent rares.
+
+Passons à l'IA et au business. Mistral AI emprunte deux cent vingt-neuf millions d'euros auprès de six banques pour étendre son centre de calcul aux Ulis, dans l'Essonne. Une partie du risque est garantie par l'État : c'est une première pour une infrastructure d'IA. La souveraineté passe donc des discours aux financements.
+
+Aux États-Unis, Oracle a rassuré les marchés : vingt-deux milliards de dollars de chiffre d'affaires sur le trimestre, en hausse de trente-huit pour cent, et un cloud qui progresse de quatre-vingts pour cent. Mais le revers existe : une dette proche de cent trente-cinq milliards, et une trésorerie qui ne redeviendra positive qu'en 2028. Pour un DSI, c'est un rappel utile : il faut aussi surveiller la santé financière de ses fournisseurs cloud.
+
+Vu d'ailleurs, maintenant. Au sommet du G20 en Floride, Donald Trump a déclaré que les États-Unis rejettent « totalement » toute régulation mondiale de l'IA, tout en se disant prêt à parler garde-fous avec la Chine. Emmanuel Macron a plaidé pour des normes internationales, et le Royaume-Uni, qui préside le G20 l'an prochain, en fait une priorité. Résultat : les groupes internationaux vont devoir jongler avec des règles qui divergent entre l'Europe et les États-Unis.
+
+Pas de nomination notable repérée hier.
+
+Votre phrase d'accroche pour vos rendez-vous : « Avec la loi NIS 2, votre comité de direction devient responsable de la cybersécurité, sanctions à la clé. Qui, autour de la table, porte ce sujet aujourd'hui ? »
+
+Bonne journée Ziryab, et à demain.
