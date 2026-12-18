@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ardian attaqué, l&#x27;IA en cyberdéfense et l&#x27;emploi des juniors</title>
+      <description>Cyberattaque chez Ardian ; Google Gemini Titanium ; étude Anthropic sur l&#x27;IA et l&#x27;emploi</description>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 +0000</pubDate>
+      <guid isPermaLink="false">veille-2026-12-18.mp3</guid>
+      <enclosure url="https://ziryabus.github.io/veille-podcast/episodes/2026-12-18.mp3" length="1304784" type="audio/mpeg"/>
+      <itunes:duration>217</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>NIS 2 adoptée, fuite interne chez Floa</title>
       <description>Loi NIS 2 adoptée, faille SAP exploitée, Mistral et la garantie de l&#x27;État</description>
       <pubDate>Thu, 17 Dec 2026 07:00:00 +0000</pubDate>
