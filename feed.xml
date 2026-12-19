@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Récap de la semaine du 14 au 18 décembre</title>
+      <description>NIS 2 adoptée, cyberattaque chez Ardian, agents IA nouvelle cible des pirates</description>
+      <pubDate>Sat, 19 Dec 2026 07:00:00 +0000</pubDate>
+      <guid isPermaLink="false">veille-2026-12-19.mp3</guid>
+      <enclosure url="https://ziryabus.github.io/veille-podcast/episodes/2026-12-19.mp3" length="3792528" type="audio/mpeg"/>
+      <itunes:duration>632</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Ardian attaqué, l&#x27;IA en cyberdéfense et l&#x27;emploi des juniors</title>
       <description>Cyberattaque chez Ardian ; Google Gemini Titanium ; étude Anthropic sur l&#x27;IA et l&#x27;emploi</description>
       <pubDate>Fri, 18 Dec 2026 07:00:00 +0000</pubDate>
