@@ -1,0 +1,21 @@
+Bonjour Ziryab, et bon début de semaine. Voici votre veille du lundi 21 décembre, qui couvre aussi le week-end. Au programme : Microsoft qui accélère sur le chiffrement post-quantique, un hébergeur français piraté, une faille critique chez ServiceNow, et une étude d'OpenAI qui pose une vraie question sur les agents IA.
+
+On commence par Microsoft. L'éditeur veut protéger ses produits et services critiques avec un chiffrement dit post-quantique d'ici fin 2027. L'échéance précédente était 2029, et avant cela 2033. C'est donc le deuxième coup d'accélérateur cette année. Ce qui est nouveau, c'est la raison. Pour Mark Russinovich, le CTO d'Azure, la menace ne vient plus seulement des ordinateurs quantiques : l'intelligence artificielle pourrait trouver une faiblesse dans le chiffrement actuel avant eux. Il précise qu'aucune faille de ce type n'est connue aujourd'hui. Mais il parle d'un enjeu « existentiel ». Pour vous, c'est un signal clair : la migration cryptographique devient un chantier 2027. Les DSI et les RSSI vont devoir faire l'inventaire de tous leurs usages du chiffrement, et ce sont des compétences rares.
+
+Deuxième sujet, en France. L'hébergeur alwaysdata, apprécié des développeurs et des PME, a confirmé une cyberattaque majeure. L'intrusion a été détectée le 15 décembre et l'attaquant neutralisé le lendemain. Il a eu accès à toute l'infrastructure et a récupéré des secrets : mots de passe, clés d'accès, jetons d'API. alwaysdata dit n'avoir vu aucun téléchargement de fichiers ou de bases de données, mais demande à tous ses clients de renouveler leurs secrets. La CNIL et le CERT-FR sont prévenus. Le nombre de clients touchés n'est pas connu. La leçon : les petits hébergeurs, souvent choisis au nom de la souveraineté, sont aussi des cibles, et la gestion des secrets devient un sujet de direction.
+
+Toujours en cyber, ServiceNow a corrigé une faille critique de sa plateforme d'IA, notée 9,3 sur 10. Elle permet à un attaquant non identifié d'exécuter du code sur une instance. ServiceNow reconnaît une exploitation limitée avant le correctif. Les instances hébergées sont déjà corrigées, les clients auto-hébergés doivent agir. Comme ServiceNow est au cœur de l'IT de beaucoup de grands comptes, c'est un bon point d'entrée pour parler gestion des vulnérabilités.
+
+Le week-end a aussi été chargé en fuites de données. Eurostar a prévenu des voyageurs après une intrusion chez un prestataire : noms, contacts, dates de naissance et trajets, mais ni passeport ni données bancaires selon la compagnie. Le Journal du Dimanche, E.Leclerc pour ses cartes de fidélité, et l'assureur Leocare figurent aussi parmi les victimes. Encore une fois, le prestataire est le maillon faible. Et juste avant les congés, quand les équipes sont réduites, c'est un bon sujet de discussion.
+
+Passons à l'IA. OpenAI a publié une étude étonnante sur son propre agent de code, Codex. 94 chercheurs ont répondu à 540 questions sur le travail de l'agent. Dans 43 % des cas, ils ne savaient pas ce que l'agent avait fait, et seulement 45 % de leurs réponses étaient justes. Entre avril et novembre, les décisions de conception prises par Codex ont été multipliées par 16. Si même OpenAI peine à superviser ses agents, les entreprises vont devoir inventer des rôles et des processus de contrôle. C'est un futur besoin de recrutement.
+
+Côté business, Anthropic a dépassé les 2 000 milliards de dollars de valorisation en Bourse jeudi, et entre aujourd'hui dans l'indice Nasdaq 100. Les fournisseurs d'IA pèsent désormais autant que les géants historiques, ce qui renforce leur pouvoir de négociation face aux DSI.
+
+Enfin, vu des États-Unis. Selon CNBC, Nvidia demande aux fournisseurs de cloud d'IA de contrôler leurs clients et de signaler toute violation des règles d'exportation. Un revendeur explique qu'acheter un petit cluster prend désormais douze mois au lieu de huit. L'accès au calcul devient géopolitique, et plus lent.
+
+Côté nominations, rien de notable chez les DSI et CTO ce week-end.
+
+Votre phrase d'accroche de la semaine : « Microsoft se donne jusqu'à fin 2027 pour changer son chiffrement. Chez vous, qui sait aujourd'hui où et comment vos données sont chiffrées ? »
+
+Belle journée, Ziryab, et à demain.
