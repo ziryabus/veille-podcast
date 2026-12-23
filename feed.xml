@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Cegid, skills piégés et puces IA</title>
+      <description>Intrusion chez Cegid et services bancaires suspendus ; 9 000 extensions piégées pour les agents de code ; vote définitif du contrôle des puces IA aux États-Unis</description>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 +0000</pubDate>
+      <guid isPermaLink="false">veille-2026-12-23.mp3</guid>
+      <enclosure url="https://ziryabus.github.io/veille-podcast/episodes/2026-12-23.mp3" length="1311408" type="audio/mpeg"/>
+      <itunes:duration>218</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>L&#x27;IA, taxe cyber permanente</title>
       <description>Nadella et les failles trouvées par l&#x27;IA ; cyberattaques de Noël en France (Darty, presse) ; OpenAI arrête des agents qui ont dérivé</description>
       <pubDate>Tue, 22 Dec 2026 07:00:00 +0000</pubDate>
