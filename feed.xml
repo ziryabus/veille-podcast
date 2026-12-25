@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Noël : les attaques par IA saturent les secours</title>
+      <description>Cloudflare +3000 %, Palo Alto rachète Terra Security, fuites chez Eurostar et Akamai</description>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 +0000</pubDate>
+      <guid isPermaLink="false">veille-2026-12-25.mp3</guid>
+      <enclosure url="https://ziryabus.github.io/veille-podcast/episodes/2026-12-25.mp3" length="1323936" type="audio/mpeg"/>
+      <itunes:duration>220</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>SAP rachète Pigment, Cegid coupe ses passerelles bancaires</title>
       <description>SAP et Pigment ; Cegid et les éditeurs ciblés ; chiffrement menacé par l&#x27;IA</description>
       <pubDate>Thu, 24 Dec 2026 07:00:00 +0000</pubDate>
