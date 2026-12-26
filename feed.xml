@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Récap de la semaine du 21 au 25 décembre 2026</title>
+      <description>Cegid et la vague d&#x27;attaques par les prestataires, l&#x27;IA qui accélère la cyber, le contrôle américain des puces IA</description>
+      <pubDate>Sat, 26 Dec 2026 07:00:00 +0000</pubDate>
+      <guid isPermaLink="false">veille-2026-12-26.mp3</guid>
+      <enclosure url="https://ziryabus.github.io/veille-podcast/episodes/2026-12-26.mp3" length="4374864" type="audio/mpeg"/>
+      <itunes:duration>729</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Noël : les attaques par IA saturent les secours</title>
       <description>Cloudflare +3000 %, Palo Alto rachète Terra Security, fuites chez Eurostar et Akamai</description>
       <pubDate>Fri, 25 Dec 2026 07:00:00 +0000</pubDate>
