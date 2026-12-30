@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Gemini, Ansible Galaxy et clés d&#x27;IA détournées</title>
+      <description>Code Gemini dérobé (à confirmer), Ansible Galaxy compromis, crédit LiteLLM d&#x27;un million de dollars</description>
+      <pubDate>Wed, 30 Dec 2026 07:00:00 +0000</pubDate>
+      <guid isPermaLink="false">veille-2026-12-30.mp3</guid>
+      <enclosure url="https://ziryabus.github.io/veille-podcast/episodes/2026-12-30.mp3" length="1400256" type="audio/mpeg"/>
+      <itunes:duration>233</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Citrix et Dataiku piratés, Gemini et la crypto</title>
       <description>Citrix et Dataiku confirment des intrusions ; cadastre piraté ; Google bride Gemini sur la cryptanalyse</description>
       <pubDate>Tue, 29 Dec 2026 07:00:00 +0000</pubDate>

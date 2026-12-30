@@ -1,0 +1,51 @@
+<div style="font-family:Arial,Helvetica,sans-serif;max-width:680px;margin:0 auto;color:#1f2937;line-height:1.5;font-size:15px">
+<p style="color:#6b7280;font-size:13px;margin:0">Veille techno · mercredi 30 décembre 2026 · nouvelles du 29 et 30 décembre</p>
+<h1 style="font-size:22px;margin:6px 0 16px">Bonjour Ziryab, voici votre veille du mercredi</h1>
+
+<div style="background:#eef2ff;border-left:4px solid #4f46e5;padding:12px 16px;margin-bottom:20px">
+<b>L'essentiel en 3 lignes</b>
+<ul style="margin:6px 0 0;padding-left:20px">
+<li>Google aurait confirmé le vol du code de deux modèles Gemini via les identifiants d'un salarié (source unique, à confirmer).</li>
+<li>Ansible Galaxy, le dépôt communautaire de l'outil d'automatisation de Red Hat, est compromis depuis le 7 décembre : la chaîne logicielle des équipes infra est visée.</li>
+<li>Les clés d'IA deviennent une cible : un attaquant s'est créé un crédit d'un million de dollars sur la passerelle LiteLLM d'une entreprise.</li>
+</ul></div>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">IA et sécurité</h2>
+
+<p><b>Google : du code de deux modèles Gemini dérobé (à confirmer).</b> Selon Cyberattaque.org, qui cite un communiqué de Google du 29 décembre, un pirate a utilisé les identifiants d'un salarié pour entrer les 24 et 25 décembre dans un environnement de test hébergeant des modèles Gemini, et a copié du code de deux d'entre eux. Google dit avoir bloqué l'intrus, travailler avec la police et n'avoir vu aucun accès aux données clients ; on ne sait pas si les « poids » des modèles ont été volés. Nous n'avons pas trouvé d'autre source à ce stade.<br>
+<i>Pourquoi c'est important pour vous :</i> après Mistral et Dataiku, c'est le troisième acteur majeur de l'IA touché en une semaine, chaque fois par un accès légitime détourné. La protection des identités à privilèges devient le sujet numéro un des RSSI pour janvier.<br>
+<a href="https://www.cyberattaque.org/google-frappe-par-une-cyberattaque-du-code-de-deux-de-ses-ia-gemini-derobe/">Cyberattaque.org, 29 déc.</a></p>
+
+<p><b>LiteLLM : un crédit d'IA d'un million de dollars créé par un attaquant.</b> Un attaquant a exploité la faille React2Shell dans le site Next.js d'une entreprise turque, rebondi jusqu'à son cluster Kubernetes et récupéré la clé maître de LiteLLM, la passerelle qui centralise les accès aux modèles d'IA. Il s'est créé une clé dotée d'un budget d'un million de dollars et a validé neuf clés de fournisseurs (Anthropic, OpenAI, Gemini…). Près de 7 800 serveurs LiteLLM étaient exposés sur Internet le 21 décembre.<br>
+<i>Pourquoi c'est important pour vous :</i> les passerelles IA concentrent les clés et le budget de toute l'entreprise. C'est un nouveau poste de risque, entre FinOps et sécurité, que peu de DSI ont encore attribué.<br>
+<a href="https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html">The Hacker News, 28 déc.</a> · <a href="https://aiweekly.co/alerts/attacker-mints-1m-litellm-virtual-key-via-react2shell-flaw">AI Weekly, 30 déc.</a></p>
+
+<p><b>Anthropic retire un test anti-fraude caché de Claude Desktop.</b> Anthropic reconnaît avoir mené du 15 au 27 décembre, sur moins de 10 % des comptes particuliers de son application Claude Desktop, un test qui relevait des informations sur l'appareil (matériel, antivirus, chiffrement, VPN, gestion par un employeur). Les conversations et documents n'étaient pas lus. L'éditeur admet que le code allait au-delà du nécessaire et que l'information était insuffisante ; les données sont en cours de suppression. Les comptes Team, Enterprise et API n'étaient pas concernés.<br>
+<i>Pourquoi c'est important pour vous :</i> les postes de travail des salariés font tourner des assistants IA qui peuvent inventorier la machine. La gouvernance des applications IA installées (lesquelles, quels comptes, quelle télémétrie) revient sur la table des DSI.<br>
+<a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Anthropic (support), déc.</a></p>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">Cyber</h2>
+
+<p><b>Ansible Galaxy compromis.</b> L'équipe d'Ansible (Red Hat, groupe IBM) a confirmé le 28 décembre l'intrusion dans Ansible Galaxy, le dépôt communautaire de modules d'automatisation, hors ligne depuis le 26. Selon les chercheurs de Lava Security et StepSecurity, l'activité malveillante remonte au 7 décembre et visait des clés AWS, des jetons Kubernetes et les jetons GitHub des utilisateurs. Aucune collection piégée n'a été trouvée à ce stade ; StepSecurity conseille de révoquer l'accès d'Ansible Galaxy à GitHub.<br>
+<i>Pourquoi c'est important pour vous :</i> Ansible est partout dans les équipes infra et cloud. Après Citrix, c'est un deuxième chantier de renouvellement de secrets pour la fin d'année, et un argument pour des profils de sécurité de la chaîne logicielle.<br>
+<a href="https://www.cyberattaque.org/cyberattaque-contre-ansible-galaxy-une-menace-pour-les-infrastructures-informatiques-du-monde-entier/">Cyberattaque.org, 29 déc.</a></p>
+
+<p><b>France : l'intérim et l'enseignement touchés.</b> Un vendeur revendique sur un forum le vol de 376 000 documents de Vision Intérim (pièces d'identité, RIB, casiers judiciaires, visites médicales) ; l'échantillon paraît cohérent, mais l'entreprise n'a pas confirmé. Campus France confirme de son côté une fuite touchant 687 000 étudiants et diplômés de son réseau d'anciens, et les Crous une nouvelle fuite sur 32 000 étudiants.<br>
+<i>Pourquoi c'est important pour vous :</i> les métiers RH et du recrutement manipulent des données parmi les plus sensibles. Un bon sujet avec les DRH : qui, chez eux, porte la sécurité des données candidats et salariés ?<br>
+<a href="https://www.cyberattaque.org/vision-interim-un-hacker-revendique-le-vol-de-376-000-documents-dinterimaires/">Cyberattaque.org, 29 déc.</a> · <a href="https://www.cyberattaque.org/campus-france-alumni-cyberattaque/">Cyberattaque.org (Campus France), 29 déc.</a></p>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">Vu d'ailleurs</h2>
+
+<p><b>Chine : les grandes banques d'État relèvent leur budget cyber de 10 à 15 %.</b> Selon Reuters, ICBC, Agricultural Bank of China et China Construction Bank vont augmenter leurs dépenses de cybersécurité 2027 pour contrer les piratages assistés par l'IA. Les fonds iront au chiffrement résistant au quantique, aux contrôles d'identité et à la sécurisation des liens avec les prestataires. La décision suit l'attaque de décembre contre plus de 50 sociétés de paiement chinoises.<br>
+<i>Pourquoi c'est important pour vous :</i> un repère chiffré utile en rendez-vous : face à l'IA offensive, de grandes banques augmentent leur budget cyber à deux chiffres. Les banques européennes, sous DORA, feront face aux mêmes arbitrages.<br>
+<a href="https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/">Reuters, 28 déc.</a> · <a href="https://aiweekly.co/alerts/reuters-chinas-icbc-agbank-and-construction-bank-lift-2027-cybersecurity-spend">AI Weekly</a></p>
+
+<p><b>DeepSeek et Moonshot misent sur les puces Huawei.</b> Selon AI Weekly, le modèle DeepSeek V4.1-Flash, sorti le 14 décembre, a été entraîné en partie sur des puces Huawei Ascend, et Moonshot AI fait tourner son modèle Kimi sur ces mêmes puces. À deux jours de l'entrée en vigueur de la loi américaine sur l'export des puces Nvidia, la Chine montre qu'elle peut s'en passer en partie.<br>
+<i>Pourquoi c'est important pour vous :</i> le marché du calcul IA se scinde en deux blocs. Pour les groupes présents en Chine, c'est un sujet d'architecture et de fournisseurs pour 2027.<br>
+<a href="https://aiweekly.co/alerts/deepseek-moonshot-tap-huawei-ascend-chips-to-cut-nvidia-reliance">AI Weekly, 29 déc.</a></p>
+
+<div style="background:#f0fdf4;border-left:4px solid #16a34a;padding:12px 16px;margin-top:20px">
+<b>Phrase d'accroche pour vos rendez-vous</b><br>
+« Mistral, Dataiku, Google : en une semaine, trois acteurs de l'IA piratés avec des accès légitimes. Qui, chez vous, sait aujourd'hui combien de clés d'IA circulent, et quel budget elles peuvent dépenser ? »
+</div>
+</div>
