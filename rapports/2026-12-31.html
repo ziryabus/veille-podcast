@@ -1,0 +1,55 @@
+<div style="font-family:Arial,Helvetica,sans-serif;max-width:680px;margin:0 auto;color:#1f2937;line-height:1.5;font-size:15px">
+<p style="color:#6b7280;font-size:13px;margin:0">Veille techno · jeudi 31 décembre 2026 · nouvelles du 30 et 31 décembre</p>
+<h1 style="font-size:22px;margin:6px 0 16px">Bonjour Ziryab, voici votre veille du jeudi</h1>
+
+<div style="background:#eef2ff;border-left:4px solid #4f46e5;padding:12px 16px;margin-bottom:20px">
+<b>L'essentiel en 3 lignes</b>
+<ul style="margin:6px 0 0;padding-left:20px">
+<li>Sébastien Lecornu prévient que l'État coupera encore des sites publics face aux cyberattaques ; le soir même, impots.gouv.fr était à l'arrêt (cause non précisée).</li>
+<li>Caisse d'Épargne : les IBAN de clients professionnels potentiellement exposés via iPaidThat, sa plateforme de facturation électronique.</li>
+<li>Les agents IA ouvrent de nouvelles portes : une faille notée 10/10 dans les serveurs MCP de l'agent UI-TARS de ByteDance est exploitée, sans correctif publié.</li>
+</ul></div>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">Politique et souveraineté</h2>
+
+<p><b>Lecornu : « il faudra encore accepter ces interruptions ».</b> Le 30 décembre, le Premier ministre a prévenu que l'État coupera lui-même certains services publics en ligne dès qu'une attaque est détectée, face à des offensives « d'une ampleur et d'une intensité sans précédent » que l'IA permet de lancer en série. Il fixera dès janvier les priorités cyber de chaque ministre, avec une règle : sécuriser l'existant avant les nouveaux usages numériques. Le soir même, impots.gouv.fr affichait une indisponibilité totale (particuliers et professionnels) ; aucune cause n'a été donnée et rien ne la relie à ce stade à une attaque. La nuit précédente, le site de l'Assemblée nationale avait été défiguré par le pirate « 0xRuby », déjà à l'origine de la revendication sur le cadastre ; un vol massif de données à l'Assemblée est évoqué mais non confirmé.<br>
+<i>Pourquoi c'est important pour vous :</i> « sécuriser l'existant avant d'innover » devient une doctrine de Matignon. Les DSI du public, puis du privé, vont devoir arbitrer leurs budgets 2027 dans ce sens : forte demande en profils RSSI, architectes sécurité et pilotes de continuité d'activité.<br>
+<a href="https://selectra.info/telecom/actualites/marche/sites-publics-2026-coupures-cyberattaques">Selectra, 30 déc.</a> · <a href="https://www.cyberattaque.org/le-site-des-impots-inaccessible-quelques-heures-apres-les-avertissements-de-sebastien-lecornu/">Cyberattaque.org (impôts), 30 déc.</a> · <a href="https://www.cyberattaque.org/cyberattaque-assemblee-nationale-et-le-site-des-legislatives-a-leur-tour-pirates/">Cyberattaque.org (Assemblée), 30 déc.</a></p>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">Cyber</h2>
+
+<p><b>Caisse d'Épargne : la facturation électronique, nouveau point faible.</b> Selon un e-mail envoyé aux clients professionnels et cité par Cyberattaque.org, un incident survenu le 25 décembre sur iPaidThat, la plateforme de facturation électronique rachetée par BPCE en 2024, a pu exposer la raison sociale et l'IBAN d'entreprises clientes. La banque affirme que ni identifiants, ni cartes, ni factures n'ont fuité, et qu'aucune opération frauduleuse n'a été constatée ; elle a porté plainte. Le nombre de clients touchés n'est pas connu.<br>
+<i>Pourquoi c'est important pour vous :</i> avec la généralisation de la facture électronique en France, ces plateformes deviennent des cibles de choix pour la fraude au faux IBAN. Un sujet à poser aux DAF et DSI : qui contrôle la sécurité de leurs prestataires de facturation ?<br>
+<a href="https://www.cyberattaque.org/caisse-depargne-les-iban-de-clients-professionnels-menaces-apres-une-cyberattaque/">Cyberattaque.org, 30 déc.</a></p>
+
+<p><b>Zoho : données de facturation de clients consultées.</b> L'éditeur indien (CRM, messagerie, comptabilité) indique dans un avis de sécurité que des attaquants ont compromis deux comptes de salariés par ingénierie sociale et consulté les coordonnées, abonnements et données de facturation de clients. Zoho assure que les données hébergées dans ses applications, les mots de passe et les jetons d'authentification n'ont pas été touchés. Le nombre de clients concernés n'est pas précisé ; source unique à ce stade.<br>
+<i>Pourquoi c'est important pour vous :</i> beaucoup d'ETI françaises utilisent Zoho. Attendez-vous à des campagnes d'hameçonnage ciblées sur ses clients en janvier : un point de vigilance à partager avec vos interlocuteurs DSI.<br>
+<a href="https://www.cyberattaque.org/zoho-des-hackers-accedent-aux-donnees-de-facturation-des-clients-apres-une-cyberattaque/">Cyberattaque.org, 30 déc.</a></p>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">IA</h2>
+
+<p><b>Agent IA de ByteDance : une faille 10/10 exploitée, sans correctif.</b> Les serveurs MCP (le protocole qui relie un agent IA aux outils de l'entreprise) de l'agent open source UI-TARS écoutent par défaut sur tout le réseau, sans authentification, et l'un d'eux exécute directement des commandes système. VulnCheck a constaté une exploitation active dès le 26 décembre. Le correctif écrit en juillet n'a jamais été publié sur npm et le projet a été archivé en novembre ; une seconde faille, notée 9,6, n'a aucun correctif.<br>
+<i>Pourquoi c'est important pour vous :</i> les développeurs installent des agents et des serveurs MCP sans passer par la DSI. C'est le « shadow AI » dans sa version la plus risquée, et un argument concret pour des profils capables de gouverner ces outils.<br>
+<a href="https://pluto.security/blog/cvss-10-in-bytedance/">Pluto Security, déc.</a> · <a href="https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261230/">Cloud Security Alliance, 30 déc.</a></p>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">Business tech</h2>
+
+<p><b>L'IA de plus en plus financée à crédit.</b> Selon une synthèse de marché de The CODEW, Goldman Sachs estime que cinq grands groupes technologiques pourraient émettre 440 milliards de dollars d'obligations en 2027, et Evercore ISI projette 1 510 milliards de dollars d'investissements pour les dix plus grandes entreprises tech, soit près de 58 % de plus qu'en 2026. Le taux américain à 10 ans a dépassé 5,1 % en séance et Micron a enchaîné sept séances de baisse. Chiffres issus d'une seule synthèse, à recouper.<br>
+<i>Pourquoi c'est important pour vous :</i> si le financement de l'IA se tend, les hyperscalers répercuteront leurs coûts. Les DSI qui négocient leurs contrats cloud et IA 2027 ont intérêt à sécuriser prix et engagements maintenant : un bon terrain pour les profils FinOps.<br>
+<a href="https://www.thecodew.com/2026/12/daily-tech-briefing-december-30-2026.html">The CODEW, 30 déc.</a></p>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">Vu d'ailleurs</h2>
+
+<p><b>New York encadre fortement les data centers.</b> La gouverneure Kathy Hochul a signé le 24 décembre une loi qui prolonge le moratoire sur les data centers géants (36 MW et plus), oblige les sites de 20 MW et plus à produire leur énergie ou à payer une prime d'accès au réseau, à viser 70 % d'énergies renouvelables d'ici 2040, et impose aux plus gros une contribution d'au moins un million de dollars par mégawatt pour les communautés locales.<br>
+<i>Pourquoi c'est important pour vous :</i> l'énergie devient la première contrainte de l'IA, aux États-Unis comme en Europe. Les débats sur les data centers en France (raccordement, eau, acceptabilité) vont s'intensifier en 2027.<br>
+<a href="https://governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law">Gouverneur de New York, 24 déc.</a></p>
+
+<p><b>France : la vague de fuites continue.</b> Un pirate revendique les données de 2,5 millions de clients d'Interflora (non confirmé) ; les laboratoires Synlab alertent leurs patients après une fuite, et le réseau de salles de sport Keepcool fait l'objet d'une revendication portant sur plus de 500 000 adhérents.<br>
+<i>Pourquoi c'est important pour vous :</i> santé, commerce, loisirs : aucun secteur n'est épargné en cette fin d'année. Les dirigeants que vous rencontrez en janvier auront presque tous un incident proche en tête.<br>
+<a href="https://www.cyberattaque.org/cyberattaque-interflora-25-millions-de-clients-revendiques-par-un-hacker/">Cyberattaque.org (Interflora), 31 déc.</a> · <a href="https://www.cyberattaque.org/les-laboratoires-synlab-alertent-leurs-patients-apres-une-fuite-de-donnees/">Cyberattaque.org (Synlab), 30 déc.</a> · <a href="https://www.cyberattaque.org/keepcool-les-adherents-exposes-apres-une-cyberattaque/">Cyberattaque.org (Keepcool), 30 déc.</a></p>
+
+<div style="background:#f0fdf4;border-left:4px solid #16a34a;padding:12px 16px;margin-top:20px">
+<b>Phrase d'accroche pour vos rendez-vous</b><br>
+« Matignon vient de fixer la règle pour 2027 : sécuriser l'existant avant de lancer de nouveaux projets numériques. Chez vous, cet arbitrage est-il déjà fait, et qui le porte ? »
+</div>
+</div>
