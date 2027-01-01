@@ -1,0 +1,55 @@
+<div style="font-family:Arial,Helvetica,sans-serif;max-width:680px;margin:0 auto;color:#1f2937;line-height:1.5;font-size:15px">
+<p style="color:#6b7280;font-size:13px;margin:0">Veille techno · vendredi 1er janvier 2027 · nouvelles du 31 décembre et du 1er janvier</p>
+<h1 style="font-size:22px;margin:6px 0 16px">Bonjour Ziryab, bonne année ! Voici votre veille du vendredi</h1>
+
+<div style="background:#eef2ff;border-left:4px solid #4f46e5;padding:12px 16px;margin-bottom:20px">
+<b>L'essentiel en 3 lignes</b>
+<ul style="margin:6px 0 0;padding-left:20px">
+<li>France Titres (ex-ANTS) : nouvelle intrusion confirmée, demandes de permis suspendues ; un pirate revendique 120 millions d'enregistrements, l'État dément toute fuite.</li>
+<li>Les États-Unis accélèrent la fin de la cryptographie actuelle : P-256 et Ed25519 interdits après 2027, RSA déprécié après 2028.</li>
+<li>La loi américaine sur l'export des puces d'IA vers la Chine entre en vigueur ce 1er janvier, sans la signature de Donald Trump.</li>
+</ul></div>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">Politique et cyber en France</h2>
+
+<p><b>France Titres : le permis de conduire à l'arrêt.</b> Le ministre de l'Intérieur Laurent Nuñez a confirmé le 31 décembre une nouvelle intrusion dans le système de gestion des permis de conduire de France Titres (ex-ANTS), suspendu depuis le 30 au soir, sans date de reprise. Il assure qu'aucune donnée n'a été exfiltrée. Quelques heures plus tard, le pirate « 0xRuby » a revendiqué 45 Go et 120 millions d'enregistrements (environ 4,5 millions de personnes, avec scans de pièces d'identité et données médicales déclarées). L'échantillon examiné par Cyberattaque.org paraît cohérent, mais les volumes ne sont pas vérifiés. Le même pirate revendique aussi Parcoursup et la ville de Bourges.<br>
+<i>Pourquoi c'est important pour vous :</i> après les impôts et l'Assemblée, c'est un service public majeur qui s'arrête. La doctrine Lecornu « sécuriser l'existant » va se traduire en recrutements urgents côté État et opérateurs publics : RSSI, gestion de crise, sécurité applicative.<br>
+<a href="https://www.cyberattaque.org/ants-une-nouvelle-cyberattaque-confirmee-les-demandes-de-permis-de-conduire-suspendues/">Cyberattaque.org (confirmation), 31 déc.</a> · <a href="https://www.cyberattaque.org/cyberattaque-de-lants-120-millions-denregistrements-revendiques/">Cyberattaque.org (revendication), 31 déc.</a></p>
+
+<p><b>Fin d'année noire pour les entreprises françaises.</b> L'incident du prestataire de facturation iPaidThat touche désormais aussi la Banque Populaire, après la Caisse d'Épargne : les deux grands réseaux de BPCE sont concernés. Galeries Lafayette (historiques d'achats), Alptis (données de santé et bancaires), Suez (utilisateurs de « Tout Sur Mon Eau ») et Fitness Park ont également alerté leurs clients.<br>
+<i>Pourquoi c'est important pour vous :</i> banque, assurance santé, distribution, services publics locaux : vos interlocuteurs de janvier auront tous une crise récente en tête. Le risque tiers (prestataires SaaS) devient le sujet prioritaire des comités de direction.<br>
+<a href="https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/">Cyberattaque.org (Banque Populaire), 31 déc.</a> · <a href="https://www.cyberattaque.org/galeries-lafayette-les-historiques-dachats-des-clients-en-fuite/">Galeries Lafayette</a> · <a href="https://www.cyberattaque.org/alptis-des-donnees-de-sante-et-bancaires-derobees-apres-une-cyberattaque/">Alptis</a></p>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">Cyber et cryptographie</h2>
+
+<p><b>Post-quantique : Washington avance le calendrier.</b> Le 30 décembre, la NSA, la CISA, le NIST et la Maison-Blanche ont publié un calendrier révisé : les courbes elliptiques de moins de 384 bits (dont P-256 et Ed25519, très répandues dans TLS, SSH et les certificats) sont dépréciées dès maintenant et interdites après le 31 décembre 2027. RSA et les autres algorithmes vulnérables au quantique seront dépréciés après 2028 et généralement interdits après 2032, au profit de ML-KEM et ML-DSA. Android et Microsoft ont déjà commencé à retirer leur confiance aux racines P-256.<br>
+<i>Pourquoi c'est important pour vous :</i> il reste douze mois pour inventorier et remplacer une partie de la cryptographie des systèmes qui travaillent avec les États-Unis. C'est un gros chantier de DSI pour 2027, et une demande nouvelle en architectes sécurité et PKI.<br>
+<a href="https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition">NIST, 30 déc.</a> · <a href="https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261231/">Cloud Security Alliance, 31 déc.</a></p>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">IA</h2>
+
+<p><b>Les laboratoires d'IA, nouvelle cible prioritaire.</b> Après le vol chez Google du code de deux modèles, Gemini 4 Hydrogen et Gemini 4 Carbon, les 24 et 25 décembre, Reuters rapporte qu'Anthropic a détecté et bloqué des tentatives similaires, sans vol constaté. Son patron Dario Amodei dit réaffecter ses meilleurs ingénieurs à la sécurité et se prononce pour une loi liant la puissance de calcul à des critères de sécurité. Aucun lien n'est établi entre les attaques ; Mistral avait aussi confirmé une intrusion en novembre.<br>
+<i>Pourquoi c'est important pour vous :</i> si les géants de l'IA ralentissent pour se protéger, les entreprises clientes vont demander des garanties de sécurité à leurs fournisseurs d'IA. Un sujet de gouvernance pour les Chief AI Officers et RSSI.<br>
+<a href="https://www.sowetan.co.za/news/business/2026-12-31-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach/">Reuters (via Sowetan), 31 déc.</a></p>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">Business tech</h2>
+
+<p><b>Oracle s'endette auprès de Broadcom pour OpenAI.</b> Selon Bloomberg, cité par The CODEW, Oracle a accepté d'emprunter jusqu'à 15,7 milliards de dollars à Broadcom pour acheter des puces conçues par OpenAI, qu'il louera ensuite à OpenAI. Le même jour, les valeurs cyber (CrowdStrike, Zscaler, Okta…) ont bondi de 4 à 7 %. Information de source unique, à recouper.<br>
+<i>Pourquoi c'est important pour vous :</i> le financement circulaire de l'IA s'amplifie, et la cybersécurité reste le segment que les marchés jugent le plus porteur pour 2027.<br>
+<a href="https://www.thecodew.com/2026/12/daily-tech-briefing-december-31-2026.html">The CODEW, 31 déc.</a></p>
+
+<h2 style="font-size:17px;border-bottom:1px solid #e5e7eb;padding-bottom:4px">Vu d'ailleurs</h2>
+
+<p><b>États-Unis : la loi sur l'export des puces d'IA entre en vigueur.</b> L'Export Controls Modernization Act, adoptée à l'unanimité au Sénat et par 331 voix contre 0 à la Chambre, s'applique autour du 1er janvier sans la signature de Donald Trump. Elle impose une licence pour toute vente de puces d'IA avancées à un acheteur lié à la Chine, interdit les Blackwell de Nvidia, exige une vérification de localisation des puces et porte les amendes à 1,2 million de dollars par infraction. Les règles sur l'accès aux puces via le cloud sont attendues vers le 2 mars. Pékin menace de riposter.<br>
+<i>Pourquoi c'est important pour vous :</i> la puissance de calcul devient un enjeu géopolitique encadré par la loi. Les groupes européens présents en Chine ou utilisant des clouds mondiaux devront vérifier leur conformité.<br>
+<a href="https://chipdispatch.com/articles/u-s-law-makes-nvidias-china-ai-chip-curbs-binding">Chip Dispatch, 31 déc.</a></p>
+
+<p><b>Corée du Sud : quatre clouds nationaux touchés en un mois.</b> Kakao Cloud, Naver Cloud, KT Cloud et NHN Cloud ont subi des incidents de sécurité ; chez Kakao, des identifiants administrateur ont été volés le 24 décembre. Source unique, à recouper.<br>
+<i>Pourquoi c'est important pour vous :</i> les clouds « souverains » ne sont pas à l'abri. Un argument pour poser, avec vos clients, la question de la sécurité au-delà du seul critère de souveraineté.<br>
+<a href="https://www.thecodew.com/2026/12/daily-tech-briefing-december-31-2026.html">The CODEW, 31 déc.</a></p>
+
+<div style="background:#f0fdf4;border-left:4px solid #16a34a;padding:12px 16px;margin-top:20px">
+<b>Phrase d'accroche pour vos rendez-vous</b><br>
+« Washington vient de donner douze mois pour abandonner une partie de la cryptographie que nous utilisons tous. Chez vous, quelqu'un sait-il déjà où elle se trouve dans vos systèmes ? »
+</div>
+</div>

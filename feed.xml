@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Permis à l&#x27;arrêt, crypto post-quantique, loi sur les puces</title>
+      <description>France Titres piraté, calendrier post-quantique américain, loi américaine sur l&#x27;export des puces d&#x27;IA</description>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 +0000</pubDate>
+      <guid isPermaLink="false">veille-2027-01-01.mp3</guid>
+      <enclosure url="https://ziryabus.github.io/veille-podcast/episodes/2027-01-01.mp3" length="1491984" type="audio/mpeg"/>
+      <itunes:duration>248</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>L&#x27;État assume les coupures face aux cyberattaques</title>
       <description>Lecornu et les sites publics coupés ; IBAN exposés chez Caisse d&#x27;Épargne ; faille 10/10 dans l&#x27;agent IA UI-TARS</description>
       <pubDate>Thu, 31 Dec 2026 07:00:00 +0000</pubDate>
