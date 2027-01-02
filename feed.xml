@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Récap de la semaine du 28 décembre au 1er janvier</title>
+      <description>France Titres et doctrine Lecornu, l&#x27;IA piratée (Mistral, Dataiku, Google), calendrier post-quantique américain</description>
+      <pubDate>Sat, 02 Jan 2027 07:00:00 +0000</pubDate>
+      <guid isPermaLink="false">veille-2027-01-02.mp3</guid>
+      <enclosure url="https://ziryabus.github.io/veille-podcast/episodes/2027-01-02.mp3" length="4259088" type="audio/mpeg"/>
+      <itunes:duration>709</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Permis à l&#x27;arrêt, crypto post-quantique, loi sur les puces</title>
       <description>France Titres piraté, calendrier post-quantique américain, loi américaine sur l&#x27;export des puces d&#x27;IA</description>
       <pubDate>Fri, 01 Jan 2027 07:00:00 +0000</pubDate>
